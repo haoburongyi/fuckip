@@ -8,7 +8,7 @@ log-level: info
 ipv6: false
 
 dns:
-  enable: true
+  enable: false
   listen: 0.0.0.0:5353
   enhanced-mode: fake-ip
   nameserver:
@@ -17,6 +17,22 @@ dns:
     - 1.1.1.1
 
 proxies:
+  - name: "VLESS-TCP-REALITY-VISION-53889-v6"
+    type: vless
+    server: 2607:9d00:2000:16::7b1a:fcf8
+    port: 53889
+    uuid: b814ade7-dda2-4cf6-afc3-2060f8602fc0
+    udp: true
+    tls: true
+    servername: www.amd.com
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: eJ85JuHpc_LU1pgU9flra4OVWRD4lDw-bhQPxsIbvk0
+      short-id: 0a4befbf8682bc53
+    client-fingerprint: chrome
+    skip-cert-verify: false
+
+
   - name: "VLESS-TCP-REALITY-VISION-53889"
     type: vless
     server: 23.95.35.74
@@ -34,18 +50,18 @@ proxies:
 
   - name: "Argo-Temp-Vless-53888"
     type: vless
-    server: prize-sandra-acid-discounts.trycloudflare.com
+    server: justin-repair-place-famous.trycloudflare.com
     port: 443
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "time.cloudflare.com"
     type: vless
@@ -54,13 +70,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "shopify.com"
     type: vless
@@ -69,13 +85,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "time.is"
     type: vless
@@ -84,13 +100,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "icook.hk"
     type: vless
@@ -99,13 +115,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "icook.tw"
     type: vless
@@ -114,13 +130,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "ip.sb"
     type: vless
@@ -129,13 +145,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "japan.com"
     type: vless
@@ -144,13 +160,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "malaysia.com"
     type: vless
@@ -159,13 +175,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "russia.com"
     type: vless
@@ -174,13 +190,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "singapore.com"
     type: vless
@@ -189,13 +205,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "skk.moe"
     type: vless
@@ -204,13 +220,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.visa.com"
     type: vless
@@ -219,13 +235,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.visa.com.sg"
     type: vless
@@ -234,13 +250,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.visa.com.hk"
     type: vless
@@ -249,13 +265,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.visa.com.tw"
     type: vless
@@ -264,13 +280,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.visa.co.jp"
     type: vless
@@ -279,13 +295,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.visakorea.com"
     type: vless
@@ -294,13 +310,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.gco.gov.qa"
     type: vless
@@ -309,13 +325,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.gov.se"
     type: vless
@@ -324,13 +340,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.gov.ua"
     type: vless
@@ -339,13 +355,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.digitalocean.com"
     type: vless
@@ -354,13 +370,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.csgo.com"
     type: vless
@@ -369,13 +385,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.whoer.net"
     type: vless
@@ -384,13 +400,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.whatismyip.com"
     type: vless
@@ -399,13 +415,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.ipget.net"
     type: vless
@@ -414,13 +430,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.hugedomains.com"
     type: vless
@@ -429,13 +445,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.udacity.com"
     type: vless
@@ -444,13 +460,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.4chan.org"
     type: vless
@@ -459,13 +475,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.okcupid.com"
     type: vless
@@ -474,13 +490,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.glassdoor.com"
     type: vless
@@ -489,13 +505,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.udemy.com"
     type: vless
@@ -504,13 +520,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.baipiao.eu.org"
     type: vless
@@ -519,13 +535,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "cdn.anycast.eu.org"
     type: vless
@@ -534,13 +550,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "cdn-all.xn--b6gac.eu.org"
     type: vless
@@ -549,13 +565,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "cdn-b100.xn--b6gac.eu.org"
     type: vless
@@ -564,13 +580,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "xn--b6gac.eu.org"
     type: vless
@@ -579,13 +595,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "edgetunnel.anycast.eu.org"
     type: vless
@@ -594,13 +610,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "alejandracaiccedo.com"
     type: vless
@@ -609,13 +625,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "nc.gocada.co"
     type: vless
@@ -624,13 +640,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "log.bpminecraft.com"
     type: vless
@@ -639,13 +655,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.boba88slot.com"
     type: vless
@@ -654,13 +670,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "gur.gov.ua"
     type: vless
@@ -669,13 +685,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.zsu.gov.ua"
     type: vless
@@ -684,13 +700,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.iakeys.com"
     type: vless
@@ -699,13 +715,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "edtunnel-dgp.pages.dev"
     type: vless
@@ -714,13 +730,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "www.d-555.com"
     type: vless
@@ -729,13 +745,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "fbi.gov"
     type: vless
@@ -744,13 +760,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "mfa.gov.ua"
     type: vless
@@ -759,13 +775,13 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
   - name: "cf.0sm.com"
     type: vless
@@ -774,18 +790,19 @@ proxies:
     uuid: ca83be4f-09e4-455e-a70e-427ef66f65e1
     udp: true
     tls: true
-    servername: prize-sandra-acid-discounts.trycloudflare.com
+    servername: justin-repair-place-famous.trycloudflare.com
     skip-cert-verify: false
     network: ws
     ws-opts:
       path: "/e39922ae2f025f7b?ed=2560"
       headers:
-        Host: prize-sandra-acid-discounts.trycloudflare.com
+        Host: justin-repair-place-famous.trycloudflare.com
 
 proxy-groups:
   - name: 节点选择
     type: select
     proxies:
+      - VLESS-TCP-REALITY-VISION-53889-v6
       - VLESS-TCP-REALITY-VISION-53889
       - Argo-Temp-Vless-53888
       - time.cloudflare.com
